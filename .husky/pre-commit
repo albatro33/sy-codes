@@ -1,0 +1,10 @@
+echo "🚀 Running lint-staged on changed files..."
+yarn lint-staged
+status=$?
+
+if [ $status -eq 0 ]; then
+  echo "✅ Linting and formatting completed successfully!"
+else
+  echo "❌ Linting failed. Please fix the issues before committing."
+  exit $status
+fi
